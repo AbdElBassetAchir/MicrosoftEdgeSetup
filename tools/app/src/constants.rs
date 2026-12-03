@@ -8,3 +8,4 @@ pub const firstPort: u16 = 8787;
 pub const lastPort: u16 = 8798;
 pub const spawnTimeout: Duration = Duration::from_secs(20);
 pub const probeTimeout: Duration = Duration::from_millis(250);
+pub const enableAppLog: bool = cfg!(debug_assertions);
