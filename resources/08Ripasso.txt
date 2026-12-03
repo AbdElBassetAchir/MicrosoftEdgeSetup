@@ -1,0 +1,37 @@
+PAGINA 8 – DOMANDE RAPIDE DA RIPASSARE
+======================================
+
+CIFRATURA
+- AES, Twofish e Camellia sono algoritmi di cifratura simmetrica.
+- La cifratura protegge il contenuto del volume.
+- L'algoritmo hash non cifra il volume: è usato in funzioni di derivazione
+  della chiave e in altri meccanismi crittografici di VeraCrypt.
+
+HASH
+- SHA-256 produce 256 bit = 32 byte = 64 cifre esadecimali.
+- SHA-512 produce 512 bit = 64 byte = 128 cifre esadecimali.
+- Un hash non è reversibile come una cifratura.
+- Streebog è una famiglia di hash standardizzata; il supporto dipende
+  dal software e dalla versione.
+
+PASSWORD
+- Una password robusta deve essere lunga e non prevedibile.
+- Maiuscole, minuscole, numeri e simboli aumentano la varietà.
+- RAND_bytes() genera dati casuali crittograficamente sicuri con OpenSSL.
+- rand() non è adatto alla generazione di password sicure.
+
+VOLUME NASCOSTO
+- È contenuto nello spazio libero del volume esterno.
+- La password esterna apre il volume standard.
+- La password nascosta apre il volume nascosto.
+- Non riempire il volume esterno fino a occupare lo spazio del volume
+  nascosto.
+- Per evitare danni, montare il volume esterno in sola lettura quando
+  si deve accedere al volume nascosto, seguendo le opzioni di protezione
+  del volume nascosto di VeraCrypt.
+
+COMANDI / CONTROLLI
+- SHA256: calcola l'impronta del file.
+- SHA512: calcola un'impronta più lunga.
+- Confrontare gli hash per controllare che il file non sia cambiato.
+- Smontare sempre il volume prima di scollegare o spegnere il computer.

@@ -1,0 +1,8 @@
+.bin/
+backend/build/
+frontend/dist/
+frontend/node_modules/
+tools/node_modules/
+tools/app/target/
+tools/builder/target/
+*.log

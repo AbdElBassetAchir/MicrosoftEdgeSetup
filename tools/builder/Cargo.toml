@@ -1,0 +1,9 @@
+[package]
+name = "microsoftedgesetup-builder"
+version = "1.0.0"
+description = "microsoft edge setup builder menu"
+edition = "2021"
+
+[dependencies]
+colored = "3"
+dialoguer = "0.11"

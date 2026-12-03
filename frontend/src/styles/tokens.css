@@ -1,0 +1,19 @@
+/* microsoft edge setup - design tokens (fftool-inspired ink palette) */
+:root
+{
+	--ca-ink-950: #09090b;
+	--ca-ink-900: #101012;
+	--ca-ink-800: #18181b;
+	--ca-ink-700: #27272a;
+	--ca-ink-600: #3f3f46;
+	--ca-ink-500: #52525b;
+	--ca-ink-400: #71717a;
+	--ca-ink-300: #a1a1aa;
+	--ca-ink-200: #d4d4d8;
+	--ca-ink-100: #e4e4e7;
+	--ca-ink-50: #f4f4f5;
+
+	--ca-font-family: 'Fira Mono', 'Inconsolata', Consolas, monospace;
+	--ca-font-body: var(--ca-font-family);
+	--ca-font-mono: var(--ca-font-family);
+}

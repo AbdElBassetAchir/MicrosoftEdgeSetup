@@ -1,0 +1,58 @@
+SOLUZIONI VERACRYPT – ESERCIZI 1 E 2
+
+ESERCIZIO 1
+
+1) VOLUME STANDARD
+- VeraCrypt → Create Volume → Create an encrypted file container → Standard VeraCrypt volume.
+- File: esercizio1.hc
+- Cifratura: Twofish
+- Dimensione: 5 MB
+- Password: Bosco27! (8 caratteri)
+- File system: FAT → Format
+- Montare il volume e copiare l’immagine di un cespuglio; quindi smontare.
+
+2) VOLUME NASCOSTO
+- Create Volume → Hidden VeraCrypt volume → selezionare esercizio1.hc.
+- Inserire la password del volume esterno: Bosco27!
+- Cifratura: AES
+- Dimensione: 3 MB
+- Password: R7!vQ2#nL9@x (12 caratteri)
+- File system: FAT → Format
+- Montare usando la password nascosta e copiare l’immagine di un albero; quindi smontare.
+
+
+ESERCIZIO 2
+
+1) VOLUME STANDARD
+- Create Volume → Create an encrypted file container → Standard VeraCrypt volume.
+- File: verifica.hc
+- Cifratura: Twofish
+- Hash: Streebog
+- Dimensione: 10 MB
+- Password: Cavallo#7Q (10 caratteri)
+- File system: NTFS → Format
+- Montare il volume e copiare l’immagine di un cavallo; quindi smontare.
+
+2) VOLUME NASCOSTO
+- Create Volume → Hidden VeraCrypt volume → selezionare verifica.hc.
+- Inserire la password del volume esterno: Cavallo#7Q
+- Cifratura: Camellia
+- Hash: SHA-512
+- Dimensione: 2 MB
+- Password: Albero!Verde#2026Qx9@ (21 caratteri)
+- File system: exFAT → Format
+- Montare usando la password nascosta e copiare l’immagine di un albero; quindi smontare.
+
+
+CONTENUTO DI password.txt
+
+ES1 STANDARD: Bosco27!
+ES1 NASCOSTO: R7!vQ2#nL9@x
+ES2 STANDARD: Cavallo#7Q
+ES2 NASCOSTO: Albero!Verde#2026Qx9@
+
+
+CONSEGNA
+Il file contenitore da consegnare è verifica.hc; salvare le password indicate in password.txt.
+Nota: il documento raccoglie entrambe le procedure, ma non crea materialmente i volumi. Le immagini devono essere molto piccole. La creazione di volumi nascosti da 2–3 MB e la formattazione NTFS/exFAT possono non essere supportate dalle dimensioni minime richieste da VeraCrypt.
+

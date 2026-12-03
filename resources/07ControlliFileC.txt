@@ -1,0 +1,71 @@
+PAGINA 7 – ALTRI CONTROLLI C UTILI
+===================================
+
+1) Verificare che un file esista e aprirlo:
+
+#include <stdio.h>
+
+int main(void) {
+    FILE *f = fopen("verifica.hc", "rb");
+    if (f == NULL) {
+        puts("File non trovato o non accessibile.");
+        return 1;
+    }
+    puts("File trovato e leggibile.");
+    fclose(f);
+    return 0;
+}
+
+2) Leggere la dimensione di un file:
+
+#include <stdio.h>
+
+int main(void) {
+    FILE *f = fopen("verifica.hc", "rb");
+    long dimensione;
+
+    if (!f) {
+        puts("Impossibile aprire il file.");
+        return 1;
+    }
+
+    if (fseek(f, 0, SEEK_END) != 0) {
+        fclose(f);
+        return 1;
+    }
+
+    dimensione = ftell(f);
+    if (dimensione < 0) {
+        fclose(f);
+        return 1;
+    }
+
+    printf("Dimensione: %ld byte\n", dimensione);
+    fclose(f);
+    return 0;
+}
+
+3) Conversione dimensioni:
+    1 MB = 1.000.000 byte (unità decimale)
+    1 MiB = 1.048.576 byte (unità binaria)
+
+   I programmi possono mostrare MB o MiB: controllare quale unità
+   utilizza il software prima di confrontare le dimensioni.
+
+4) Controllare che una stringa abbia esattamente 10 caratteri:
+
+#include <stdio.h>
+#include <string.h>
+
+int main(void) {
+    char s[100];
+    printf("Inserisci stringa: ");
+    if (scanf("%99s", s) != 1) return 1;
+
+    if (strlen(s) == 10)
+        puts("Lunghezza corretta.");
+    else
+        puts("Lunghezza errata.");
+
+    return 0;
+}

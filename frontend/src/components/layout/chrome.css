@@ -1,0 +1,209 @@
+/* microsoft edge setup - glassy sidebar and window controls */
+
+.ca-app-sidebar
+{
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: 0;
+	width: 48px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+	padding: 10px 0 10px;
+	background: rgba(12, 12, 15, 0.42);
+	backdrop-filter: blur(26px) saturate(1.45);
+	-webkit-backdrop-filter: blur(26px) saturate(1.45);
+	z-index: 120;
+	user-select: none;
+}
+
+.ca-sidebar-brand
+{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 26px;
+	color: var(--ca-ink-200);
+}
+
+.ca-sidebar-logo
+{
+	width: 18px;
+	height: 18px;
+	object-fit: contain;
+	filter: brightness(0) invert(1);
+}
+
+.ca-sidebar-nav
+{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+	width: 100%;
+}
+
+.ca-sidebar-spacer
+{
+	flex: 1;
+	width: 100%;
+}
+
+.ca-sidebar-action
+{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 28px;
+	height: 28px;
+	color: var(--ca-ink-200);
+	opacity: 0.4;
+	transition: opacity 160ms ease, color 160ms ease;
+}
+
+.ca-sidebar-action-icon
+{
+	transform: scale(0.8);
+	transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ca-sidebar-action:hover
+{
+	opacity: 1;
+	color: #ffffff;
+}
+
+.ca-sidebar-action:hover .ca-sidebar-action-icon
+{
+	transform: scale(1);
+}
+
+.ca-sidebar-action:active .ca-sidebar-action-icon
+{
+	transform: scale(0.88);
+}
+
+.ca-sidebar-action-open
+{
+	opacity: 1;
+	color: #ffffff;
+}
+
+.ca-sidebar-action-open .ca-sidebar-action-icon
+{
+	transform: scale(1);
+}
+
+.ca-sidebar-turn:hover .ca-sidebar-action-icon
+{
+	transform: scale(1) rotate(90deg);
+}
+
+.ca-sidebar-turn:active .ca-sidebar-action-icon
+{
+	transform: scale(0.88) rotate(90deg);
+}
+
+.ca-sidebar-turn.ca-sidebar-action-open .ca-sidebar-action-icon
+{
+	transform: scale(1) rotate(90deg);
+}
+
+.ca-page
+{
+	position: absolute;
+	inset: 0 0 0 48px;
+	z-index: 100;
+	display: flex;
+	flex-direction: column;
+	padding: 0 14px 12px;
+}
+
+.ca-topbar
+{
+	flex: none;
+	width: 100%;
+	height: 34px;
+}
+
+.ca-settings
+{
+	z-index: 110;
+	display: none;
+	background: rgba(12, 12, 15, 0.42);
+	backdrop-filter: blur(26px) saturate(1.45);
+	-webkit-backdrop-filter: blur(26px) saturate(1.45);
+}
+
+.ca-settings-open
+{
+	display: flex;
+}
+
+.ca-settings-body
+{
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.ca-setting
+{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	width: 100%;
+	padding: 12px 14px;
+	background: rgba(255, 255, 255, 0.04);
+	text-align: left;
+}
+
+.ca-setting:hover
+{
+	background: rgba(255, 255, 255, 0.07);
+}
+
+.ca-setting-text
+{
+	color: var(--ca-ink-100);
+	font-size: 12.5px;
+}
+
+.ca-setting-value
+{
+	color: var(--ca-ink-400);
+	font-size: 11.5px;
+}
+
+.ca-window-controls
+{
+	position: fixed;
+	top: 4px;
+	right: 6px;
+	z-index: 130;
+	display: flex;
+	align-items: center;
+	gap: 2px;
+}
+
+.ca-window-btn
+{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 34px;
+	height: 28px;
+	background: none;
+	border: none;
+	cursor: pointer;
+	color: var(--ca-ink-300);
+	transition: color 100ms ease-out;
+}
+
+.ca-window-btn:hover
+{
+	color: #ffffff;
+}

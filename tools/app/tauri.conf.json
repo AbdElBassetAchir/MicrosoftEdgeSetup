@@ -1,0 +1,39 @@
+{
+	"$schema": "https://schema.tauri.app/config/2",
+	"productName": "MicrosoftEdgeSetup",
+	"version": "1.0.0",
+	"identifier": "io.microsoftedgesetup.app",
+	"build": {
+		"devUrl": "http://localhost:5173",
+		"frontendDist": "../../frontend/dist"
+	},
+	"app": {
+		"windows": [
+			{
+				"label": "main",
+				"title": "MicrosoftEdgeSetup",
+				"width": 1280,
+				"height": 800,
+				"minWidth": 420,
+				"minHeight": 280,
+				"center": true,
+				"alwaysOnTop": true,
+				"decorations": false,
+				"transparent": false,
+				"shadow": false,
+				"visible": false,
+				"focus": true,
+				"resizable": true,
+				"skipTaskbar": true,
+				"dragDropEnabled": false
+			}
+		],
+		"security": {
+			"csp": null
+		}
+	},
+	"bundle": {
+		"active": false,
+		"icon": ["icons/32x32.png", "icons/icon.ico"]
+	}
+}

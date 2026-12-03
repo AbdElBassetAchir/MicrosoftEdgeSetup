@@ -1,0 +1,50 @@
+/* microsoft edge setup - shell layout and background layers */
+.ca-root
+{
+	width: 100vw;
+	height: 100vh;
+	background-color: var(--ca-ink-950);
+	color: var(--ca-ink-100);
+	overflow: hidden;
+	position: relative;
+}
+
+.ca-background
+{
+	position: absolute;
+	inset: 0;
+	background-color: var(--ca-ink-950);
+	background-image: var(--ca-background-url, url('/background.jpg'));
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	filter: grayscale(0.15) brightness(0.7);
+	z-index: 0;
+	pointer-events: none;
+	user-select: none;
+	transform: translateZ(0);
+}
+
+.ca-offline
+{
+	position: absolute;
+	left: 48px;
+	right: 12px;
+	bottom: 8px;
+	z-index: 105;
+	padding: 6px 10px;
+	background: rgba(12, 12, 15, 0.72);
+	color: var(--ca-ink-100);
+	font-size: 12px;
+	text-align: center;
+}
+
+.ca-scrim
+{
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+	pointer-events: none;
+	background:
+		radial-gradient(130% 120% at 18% 0%, rgba(9, 9, 11, 0.28) 0%, rgba(9, 9, 11, 0.62) 72%);
+}

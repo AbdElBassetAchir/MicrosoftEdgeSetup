@@ -1,0 +1,36 @@
+PAGINA 6 – COMANDI UTILI DI VERACRYPT
+======================================
+
+Esempi da terminale. Il percorso dell'eseguibile e le lettere di unità
+possono cambiare in base al sistema operativo.
+
+Windows (eseguibile spesso VeraCrypt.exe):
+    VeraCrypt.exe /?
+
+Montare un contenitore su una lettera libera:
+    VeraCrypt.exe /v "C:\percorso\verifica.hc" /l X
+
+Smontare il volume montato su X:
+    VeraCrypt.exe /d X
+
+Smontare tutti i volumi VeraCrypt:
+    VeraCrypt.exe /d
+
+Montaggio senza interfaccia grafica:
+    VeraCrypt.exe /q /v "C:\percorso\verifica.hc" /l X
+
+Linux (se il comando veracrypt è nel PATH):
+    veracrypt --text --mount /percorso/verifica.hc /mnt/veracrypt
+    veracrypt --dismount /mnt/veracrypt
+    veracrypt --dismount
+
+IMPORTANTE
+----------
+- Il comando di montaggio chiede la password, salvo opzioni aggiuntive.
+- Non mettere password direttamente nella riga di comando: possono
+  restare nella cronologia o essere visibili nei processi.
+- Non usare /force o opzioni di formattazione senza aver verificato
+  attentamente il volume e i dati.
+- Per creare volumi nascosti, usare la procedura guidata di VeraCrypt:
+  è più difficile commettere errori sui parametri del volume esterno
+  e di quello nascosto.

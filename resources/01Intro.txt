@@ -1,0 +1,23 @@
+VERACRYPT + LINGUAGGIO C
+Codici e comandi extra per verifica
+===================================
+
+Questa guida raccoglie esempi aggiuntivi che potrebbero essere richiesti:
+- generazione e controllo password in C;
+- calcolo e verifica hash;
+- controllo integrità dei file;
+- comandi da terminale di VeraCrypt.
+
+REQUISITI
+---------
+Per gli esempi C con funzioni crittografiche serve OpenSSL (libreria libcrypto).
+
+Compilazione Linux:
+    gcc programma.c -o programma -lcrypto
+
+Compilazione Windows (MinGW):
+    gcc programma.c -o programma.exe -lcrypto
+
+Nota: gli esempi usano SHA-256. Per SHA-512 basta cambiare EVP_sha256()
+in EVP_sha512(). La disponibilità di Streebog dipende dalla versione e
+dai provider OpenSSL installati.

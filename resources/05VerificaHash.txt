@@ -1,0 +1,30 @@
+PAGINA 5 – VERIFICARE UN HASH E L'INTEGRITÀ DI UN FILE
+=======================================================
+
+Procedura:
+1. Calcolare l'hash del file originale.
+2. Salvare o annotare il valore.
+3. Ricalcolare l'hash dopo il trasferimento.
+4. Confrontare i due valori: se coincidono, il contenuto è uguale con
+   probabilità estremamente alta.
+
+Esempio da terminale
+--------------------
+Linux:
+    sha256sum verifica.hc
+    sha512sum verifica.hc
+
+Windows PowerShell:
+    Get-FileHash .\verifica.hc -Algorithm SHA256
+    Get-FileHash .\verifica.hc -Algorithm SHA512
+
+Windows CMD:
+    certutil -hashfile verifica.hc SHA256
+    certutil -hashfile verifica.hc SHA512
+
+NOTA SULLA SICUREZZA
+--------------------
+Un hash semplice serve a controllare integrità, non a proteggere una
+password. Per memorizzare password in un'applicazione si usano funzioni
+dedicate come Argon2id, scrypt, bcrypt o PBKDF2 con salt casuale.
+Non salvare mai password in chiaro nei programmi.
